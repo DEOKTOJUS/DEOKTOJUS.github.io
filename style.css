@@ -1,0 +1,83 @@
+body {
+    background-color: black;
+}
+
+h1 {
+    color: white;
+    font-size: 70px;
+    text-transform: uppercase;
+    font-family: "Yanone Kaffeesatz", sans-serif;
+    text-align: center;
+}
+
+.item-section {
+    background-color: indianred;
+    border-radius: 25px;
+    margin-top: 20px;
+    margin-left: 185px;
+    margin-right: 185px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 50px;
+    padding-right: 50px;
+    color: white;
+    font-family: "Yanone Kaffeesatz", sans-serif;
+    font-size: 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+#header ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+#header li {
+    list-style-type: none;
+    background-color: indianred;
+    border-radius: 100px;
+    font-family: "Yanone Kaffeesatz", sans-serif;
+}
+
+#header li a {
+    display: block;
+    padding: 12px 20px;
+    border-radius: 100px;
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    text-align: center;
+}
+
+#header li a:hover {
+    background-color: rgba(255, 125, 34, 1.00);
+}
+
+#footer {
+    color: white;
+    text-align: center;
+}
+
+/* Media Query - Responsive */
+/* This code selects the page when the screen size is a particular width. In this case, the selector applies to our website UNTIL the screen size is smaller than 900px. */
+@media screen and (min-width: 900px) {
+    body {
+        background-color: #000000;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .item {
+        width: 47%;
+        float: left;
+        margin-left: 15px;
+        margin-bottom: 15px;
+    }
+
+    .footer {
+        color: white;
+        clear: left;
+    }
+}
